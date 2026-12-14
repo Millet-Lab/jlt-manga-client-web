@@ -1,2 +1,3 @@
 # jlt-manga-client-web
 'Junior - Le Terrible' e-commerce website + Administration
+https://img.shields.io/badge/ASP.NET_Core-MVC-512BD4?logo=dotnet&logoColor=white https://img.shields.io/badge/C%23-.NET-239120?logo=sharp&logoColor=white https://img.shields.io/badge/Bootstrap-5-7952B3?logo=bootstrap&logoColor=white https://img.shields.io/badge/Architecture-MVC-blue https://img.shields.io/badge/Backend-REST_API-green https://img.shields.io/badge/Database-PostgreSQL-4169E1?logo=postgresql&logoColor=white https://img.shields.io/badge/Payment-Stripe-635BFF?logo=stripe&logoColor=white https://img.shields.io/badge/Status-In_Development-orange
